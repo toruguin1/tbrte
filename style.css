@@ -1,0 +1,175 @@
+*{
+	box-sizing:border-box;
+	margin:0;
+	padding:0
+}
+
+body{
+	font-family:Arial;
+	background:white;
+	color:black
+}
+
+#header{
+	background:lightblue;
+	padding:10px
+}
+
+.nav a{
+	color:blue;
+	text-decoration:none;
+	padding:5px;
+	margin-right:8px
+}
+
+.nav a:hover{
+	color:red
+}
+
+#escrita1,#escrita2,#escrita3{
+	padding:15px;
+	background:lightyellow;
+	margin:10px
+}
+
+#escrita1 h1,#escrita2 h1,#escrita3 h1{
+	font-size:22px;
+	color:darkblue
+}
+
+#escrita1 p,#escrita2 p,#escrita3 p{
+	color:black;
+	margin-top:8px
+}
+
+#escrita2 a{
+	color:blue
+}
+
+#jogadores{
+	padding:15px
+}
+
+#jogadores h2{
+	color:darkblue;
+	margin-bottom:10px
+}
+
+.foto-jogador{
+	border:1px solid black;
+	padding:10px;
+	margin-bottom:10px;
+	background:lightcyan
+}
+
+.foto-jogador h3{
+	color:darkblue;
+	margin-top:5px
+}
+
+.foto-jogador p,.foto-jogador ul{
+	color:black;
+	font-size:14px;
+	margin-top:4px
+}
+
+#stats{
+	padding:15px
+}
+
+#stats h2{
+	color:darkblue;
+	margin-bottom:10px
+}
+
+#botoes{
+	padding:15px
+}
+
+#botoes a{
+	background:lightblue;
+	color:black;
+	padding:6px 10px;
+	text-decoration:none;
+	margin-right:8px;
+	border:1px solid black
+}
+
+#botoes a:hover{
+	background:blue;
+	color:white
+}
+
+#footer{
+	text-align:center;
+	padding:10px;
+	background:lightblue;
+	color:black;
+	margin-top:20px;
+	border-top:2px solid black
+}
+
+@media(max-width:600px){
+	#header{
+		padding:5px
+	}
+	
+	.nav a{
+		display:block;
+		margin:5px 0
+	}
+	
+	#escrita1,#escrita2,#escrita3{
+		padding:10px
+	}
+	
+	#footer{
+		padding:5px
+	}
+}
+
+@media(min-width:601px) and (max-width:1024px){
+	#header{
+		padding:15px
+	}
+	
+	.nav{
+		display:flex;
+		justify-content:center
+	}
+	
+	.nav a{
+		margin:0 10px
+	}
+	
+	#escrita1,#escrita2,#escrita3{
+		padding:30px
+	}
+	
+	#footer{
+		padding:15px
+	}
+}
+
+@media(min-width:1025px){
+	#header{
+		padding:20px
+	}
+	
+	.nav{
+		display:flex;
+		justify-content:flex-end
+	}
+	
+	.nav a{
+		margin:0 15px
+	}
+	
+	#escrita1,#escrita2,#escrita3{
+		padding:40px
+	}
+	
+	#footer{
+		padding:20px
+	}
+}
